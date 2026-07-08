@@ -1,0 +1,59 @@
+Dataset: 13-28819_10min
+============================================================
+
+Rows: 125
+Columns: 41
+
+Start Time: 2012-03-13 03:10:00
+End Time: 2012-03-13 23:50:00
+
+Data Quality Summary
+--------------------
+Missing Values: 0
+Total Cells: 5125
+Data Availability: 100.00%
+Duplicate Timestamps: 0
+
+Missing Values By Column
+------------------------
+Timestamp (UTC+05:30): 0
+Spd 80m S [m/s]: 0
+Spd 80m S SD [m/s]: 0
+Spd 80m S Gust [m/s]: 0
+Spd 78m S [m/s]: 0
+Spd 78m S SD [m/s]: 0
+Spd 78m S Gust [m/s]: 0
+Spd 50m S [m/s]: 0
+Spd 50m S SD [m/s]: 0
+Spd 50m S Gust [m/s]: 0
+Spd 20m S [m/s]: 0
+Spd 20m S SD [m/s]: 0
+Spd 20m S Gust [m/s]: 0
+Dir 80m N [°]: 0
+Dir 80m N SD [°]: 0
+Dir 50m N [°]: 0
+Dir 50m N SD [°]: 0
+Tmp 10m [°C]: 0
+C1-SWI C3 TimeOfMax [m/s]: 0
+C1-SWI C3 TimeOfMin [m/s]: 0
+C1-SWI C3 Sample [m/s]: 0
+A5-SWI PV1 TimeOfMax [°]: 0
+A5-SWI PV1 TimeOfMin [°]: 0
+C2-SWI C3 TimeOfMax [m/s]: 0
+C2-SWI C3 TimeOfMin [m/s]: 0
+C2-SWI C3 Sample [m/s]: 0
+C3-SWI C3 TimeOfMax [m/s]: 0
+C3-SWI C3 TimeOfMin [m/s]: 0
+C3-SWI C3 Sample [m/s]: 0
+A6-SWI PV1 TimeOfMax [°]: 0
+A6-SWI PV1 TimeOfMin [°]: 0
+C4-SWI C3 TimeOfMax [m/s]: 0
+C4-SWI C3 TimeOfMin [m/s]: 0
+C4-SWI C3 Sample [m/s]: 0
+A7-SWI 10k Probe TimeOfMax [°C]: 0
+A7-SWI 10k Probe TimeOfMin [°C]: 0
+A8-Insolation Avg: 0
+A8-Insolation TimeOfMax: 0
+A8-Insolation TimeOfMin: 0
+A8-Insolation Sample: 0
+A8-Insolation StdDev: 0

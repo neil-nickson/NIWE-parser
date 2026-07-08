@@ -1,0 +1,16 @@
+D222156_20240502_0000
+
+Rows: 144
+Columns: 126
+
+Start Time: 2024-05-02 00:00:00
+End Time: 2024-05-02 23:50:00
+
+Wind Shear Exponent (α): 0.4803
+
+Wind Speed Channels: 100N;wind_speed;Avg, 100S;wind_speed;Avg, 80S;wind_speed;Avg, 50s;wind_speed;Avg, 10s;wind_speed;Avg
+Wind Direction Channels: 98N;wind_direction;Avg, 78N;wind_direction;Avg, 48N;wind_direction;Avg
+Temperature Channels: Temperature 2;humidity;Avg, Temperature 2;temperature;Avg, Temperature 2;dew_point;Avg, Temperature 2;mixing_ratio;Avg
+Battery Channels: None
+Humidity Channels: Temperature 2;humidity;Avg
+Pressure Channels: barometric pressure;air_pressure;Avg

@@ -1,0 +1,135 @@
+Rows: 144
+Columns: 126
+
+Missing Values: 0
+Total Cells: 18144
+Data Availability %: 100.00
+Duplicate Timestamps: 0
+
+Missing Values By Column
+100N;wind_speed;Avg: 0
+100N;wind_speed;Max: 0
+100N;wind_speed;Min: 0
+100N;wind_speed;StdDev: 0
+100N;wind_speed;Count: 0
+100S;wind_speed;Avg: 0
+100S;wind_speed;Max: 0
+100S;wind_speed;Min: 0
+100S;wind_speed;StdDev: 0
+100S;wind_speed;Count: 0
+80S;wind_speed;Avg: 0
+80S;wind_speed;Max: 0
+80S;wind_speed;Min: 0
+80S;wind_speed;StdDev: 0
+80S;wind_speed;Count: 0
+50s;wind_speed;Avg: 0
+50s;wind_speed;Max: 0
+50s;wind_speed;Min: 0
+50s;wind_speed;StdDev: 0
+50s;wind_speed;Count: 0
+10s;wind_speed;Avg: 0
+10s;wind_speed;Max: 0
+10s;wind_speed;Min: 0
+10s;wind_speed;StdDev: 0
+10s;wind_speed;Count: 0
+98N;wind_direction;Avg: 0
+98N;wind_direction;StdDev: 0
+98N;wind_direction;Count: 0
+78N;wind_direction;Avg: 0
+78N;wind_direction;StdDev: 0
+78N;wind_direction;Count: 0
+48N;wind_direction;Avg: 0
+48N;wind_direction;StdDev: 0
+48N;wind_direction;Count: 0
+Temperature 2;humidity;Avg: 0
+Temperature 2;humidity;Max: 0
+Temperature 2;humidity;Min: 0
+Temperature 2;humidity;StdDev: 0
+Temperature 2;humidity;Count: 0
+Temperature 2;temperature;Avg: 0
+Temperature 2;temperature;Max: 0
+Temperature 2;temperature;Min: 0
+Temperature 2;temperature;StdDev: 0
+Temperature 2;temperature;Count: 0
+barometric pressure;air_pressure;Avg: 0
+barometric pressure;air_pressure;Max: 0
+barometric pressure;air_pressure;Min: 0
+barometric pressure;air_pressure;StdDev: 0
+barometric pressure;air_pressure;Count: 0
+Temperature 2;dew_point;Avg: 0
+Temperature 2;dew_point;Max: 0
+Temperature 2;dew_point;Min: 0
+Temperature 2;dew_point;StdDev: 0
+Temperature 2;dew_point;Count: 0
+Temperature 2;mixing_ratio;Avg: 0
+Temperature 2;mixing_ratio;Max: 0
+Temperature 2;mixing_ratio;Min: 0
+Temperature 2;mixing_ratio;StdDev: 0
+Temperature 2;mixing_ratio;Count: 0
+15m;solar_irradiance;Avg: 0
+15m;solar_irradiance;Max: 0
+15m;solar_irradiance;Min: 0
+15m;solar_irradiance;StdDev: 0
+15m;solar_irradiance;Count: 0
+A1;Avg: 0
+A1;Max: 0
+A1;Min: 0
+A1;StdDev: 0
+A1;Count: 0
+A2;Avg: 0
+A2;Max: 0
+A2;Min: 0
+A2;StdDev: 0
+A2;Count: 0
+A3;Avg: 0
+A3;Max: 0
+A3;Min: 0
+A3;StdDev: 0
+A3;Count: 0
+A4;Avg: 0
+A4;Max: 0
+A4;Min: 0
+A4;StdDev: 0
+A4;Count: 0
+AC1;Avg: 0
+AC1;Max: 0
+AC1;Min: 0
+AC1;StdDev: 0
+AC1;Count: 0
+C1;Avg: 0
+C1;Max: 0
+C1;Min: 0
+C1;StdDev: 0
+C1;Count: 0
+C2;Avg: 0
+C2;Max: 0
+C2;Min: 0
+C2;StdDev: 0
+C2;Count: 0
+C3;Avg: 0
+C3;Max: 0
+C3;Min: 0
+C3;StdDev: 0
+C3;Count: 0
+C4;Avg: 0
+C4;Max: 0
+C4;Min: 0
+C4;StdDev: 0
+C4;Count: 0
+C5;Avg: 0
+C5;Max: 0
+C5;Min: 0
+C5;StdDev: 0
+C5;Count: 0
+R1C1_1;Count: 0
+R1C1_2;Count: 0
+R1C1_3;Count: 0
+R1C1_4;Count: 0
+V;Avg: 0
+V;Max: 0
+V;Min: 0
+I;Avg: 0
+I;Max: 0
+I;Min: 0
+T;Avg: 0
+addr: 0

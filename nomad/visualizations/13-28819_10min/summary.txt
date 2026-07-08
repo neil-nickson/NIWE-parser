@@ -1,0 +1,37 @@
+Dataset: 13-28819_10min
+============================================================
+
+Rows: 125
+Columns: 41
+
+Start Time: 2012-03-13 03:10:00
+End Time: 2012-03-13 23:50:00
+
+Wind Shear Analysis
+-------------------
+Wind Shear Exponent (α): 0.2608
+
+Wind Speed Channels
+-------------------
+Spd 80m S [m/s]
+Spd 78m S [m/s]
+Spd 50m S [m/s]
+Spd 20m S [m/s]
+
+Wind Direction Channels
+-----------------------
+Dir 80m N [°]
+Dir 50m N [°]
+
+Temperature Channels
+--------------------
+Tmp 10m [°C]
+
+Battery Channels
+----------------
+
+Humidity Channels
+-----------------
+
+Pressure Channels
+-----------------

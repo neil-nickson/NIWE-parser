@@ -1,0 +1,17 @@
+Dataset Name: 998020170517009
+========================================
+Rows: 144
+Columns: 60
+
+Start Time: 2017-05-17 00:00:00
+End Time: 2017-05-17 23:50:00
+
+Wind Shear Exponent (alpha): 0.147
+
+Channels Found:
+- Wind Speed Channels: 24
+- Wind Direction Channels: 12
+- Temperature Channels: 8
+- Battery Channels: 4
+- Humidity Channels: 0
+- Pressure Channels: 4

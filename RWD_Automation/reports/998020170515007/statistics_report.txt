@@ -1,0 +1,170 @@
+Statistics Report
+========================================
+
+WindSpeed_120m_SN5261_Avg:
+  Mean: 6.655
+  Median: 7.278
+  Minimum: 1.338
+  Maximum: 12.230
+  Standard Deviation: 2.706
+
+WindSpeed_120m_SN5261_SD:
+  Mean: 0.783
+  Median: 0.694
+  Minimum: 0.347
+  Maximum: 2.236
+  Standard Deviation: 0.358
+
+WindSpeed_120m_SN5261_Max:
+  Mean: 8.560
+  Median: 9.217
+  Minimum: 2.509
+  Maximum: 16.676
+  Standard Deviation: 2.972
+
+WindSpeed_120m_SN5261_Min:
+  Mean: 4.639
+  Median: 4.745
+  Minimum: 0.273
+  Maximum: 10.026
+  Standard Deviation: 2.552
+
+WindSpeed_120m_SN5746_Avg:
+  Mean: 6.717
+  Median: 7.365
+  Minimum: 1.362
+  Maximum: 14.180
+  Standard Deviation: 2.766
+
+WindSpeed_120m_SN5746_SD:
+  Mean: 0.738
+  Median: 0.670
+  Minimum: 0.335
+  Maximum: 2.254
+  Standard Deviation: 0.313
+
+WindSpeed_120m_SN5746_Max:
+  Mean: 8.545
+  Median: 9.245
+  Minimum: 2.484
+  Maximum: 16.763
+  Standard Deviation: 2.957
+
+WindSpeed_120m_SN5746_Min:
+  Mean: 4.856
+  Median: 5.590
+  Minimum: 0.230
+  Maximum: 10.950
+  Standard Deviation: 2.631
+
+WindSpeed_90m_SN5747_Avg:
+  Mean: 6.262
+  Median: 6.896
+  Minimum: 1.068
+  Maximum: 13.065
+  Standard Deviation: 2.479
+
+WindSpeed_90m_SN5747_SD:
+  Mean: 0.748
+  Median: 0.669
+  Minimum: 0.365
+  Maximum: 2.064
+  Standard Deviation: 0.282
+
+WindSpeed_90m_SN5747_Max:
+  Mean: 8.173
+  Median: 8.520
+  Minimum: 1.788
+  Maximum: 15.405
+  Standard Deviation: 2.714
+
+WindSpeed_90m_SN5747_Min:
+  Mean: 4.400
+  Median: 4.765
+  Minimum: 0.264
+  Maximum: 10.082
+  Standard Deviation: 2.306
+
+WindSpeed_90m_SN5750_Avg:
+  Mean: 6.217
+  Median: 6.856
+  Minimum: 0.980
+  Maximum: 11.381
+  Standard Deviation: 2.454
+
+WindSpeed_90m_SN5750_SD:
+  Mean: 0.833
+  Median: 0.698
+  Minimum: 0.397
+  Maximum: 2.248
+  Standard Deviation: 0.368
+
+WindSpeed_90m_SN5750_Max:
+  Mean: 8.273
+  Median: 8.476
+  Minimum: 1.753
+  Maximum: 16.021
+  Standard Deviation: 2.804
+
+WindSpeed_90m_SN5750_Min:
+  Mean: 4.133
+  Median: 4.011
+  Minimum: 0.231
+  Maximum: 9.222
+  Standard Deviation: 2.214
+
+WindSpeed_50m_SN5751_Avg:
+  Mean: 5.606
+  Median: 5.988
+  Minimum: 0.902
+  Maximum: 11.973
+  Standard Deviation: 2.138
+
+WindSpeed_50m_SN5751_SD:
+  Mean: 0.779
+  Median: 0.699
+  Minimum: 0.398
+  Maximum: 2.251
+  Standard Deviation: 0.278
+
+WindSpeed_50m_SN5751_Max:
+  Mean: 7.642
+  Median: 7.820
+  Minimum: 1.774
+  Maximum: 15.391
+  Standard Deviation: 2.541
+
+WindSpeed_50m_SN5751_Min:
+  Mean: 3.682
+  Median: 4.035
+  Minimum: 0.250
+  Maximum: 9.253
+  Standard Deviation: 1.869
+
+WindSpeed_Avg:
+  Mean: 0.350
+  Median: 0.350
+  Minimum: 0.350
+  Maximum: 0.350
+  Standard Deviation: 0.000
+
+WindSpeed_SD:
+  Mean: 0.000
+  Median: 0.000
+  Minimum: 0.000
+  Maximum: 0.000
+  Standard Deviation: 0.000
+
+WindSpeed_Max:
+  Mean: 0.350
+  Median: 0.350
+  Minimum: 0.350
+  Maximum: 0.350
+  Standard Deviation: 0.000
+
+WindSpeed_Min:
+  Mean: 0.350
+  Median: 0.350
+  Minimum: 0.350
+  Maximum: 0.350
+  Standard Deviation: 0.000

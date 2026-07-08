@@ -1,0 +1,20 @@
+Dataset: 02-00001_1min
+============================================================
+
+Rows: 1440
+Columns: 2
+
+Start Time: 2010-12-02 00:00:00
+End Time: 2010-12-02 23:59:00
+
+Data Quality Summary
+--------------------
+Missing Values: 0
+Total Cells: 2880
+Data Availability: 100.00%
+Duplicate Timestamps: 0
+
+Missing Values By Column
+------------------------
+Timestamp (UTC+05:30): 0
+A6-NRG 200P VectorStdDev [°]: 0

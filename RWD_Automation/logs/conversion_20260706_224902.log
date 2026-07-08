@@ -1,0 +1,117 @@
+2026-07-06 22:49:02,992 | INFO | Found 10 RWD file(s) in /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/input
+2026-07-06 22:49:02,992 | INFO | Starting RWD to TXT conversion via SDR ...
+2026-07-06 22:49:02,992 | DEBUG |   Platform       : Darwin
+2026-07-06 22:49:02,992 | DEBUG |   SDR path       : /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe
+2026-07-06 22:49:02,992 | DEBUG |   Input folder   : /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/input
+2026-07-06 22:49:02,992 | DEBUG |   TXT output     : /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/outputs/txt
+2026-07-06 22:49:02,992 | DEBUG |   Use site file  : False
+2026-07-06 22:49:02,992 | INFO | Detected macOS — using Wine to run SDR.exe
+2026-07-06 22:49:03,613 | DEBUG |   Wine version: wine-11.0
+2026-07-06 22:49:03,613 | INFO | No .NSF site file configured. Continuing without a site file.
+2026-07-06 22:49:03,613 | INFO |   Processing: 998020170513005.RWD
+2026-07-06 22:49:03,614 | DEBUG |     Copied 998020170513005.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170513005.RWD
+2026-07-06 22:49:03,614 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170513005.RWD
+2026-07-06 22:49:10,056 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:10,057 | INFO |     ✓ TXT created: 998020170513005.txt
+2026-07-06 22:49:10,057 | INFO |   Processing: 998020170516008.RWD
+2026-07-06 22:49:10,057 | DEBUG |     Copied 998020170516008.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170516008.RWD
+2026-07-06 22:49:10,057 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170516008.RWD
+2026-07-06 22:49:15,908 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:15,908 | INFO |     ✓ TXT created: 998020170516008.txt
+2026-07-06 22:49:15,909 | INFO |   Processing: 998020170511003.RWD
+2026-07-06 22:49:15,909 | DEBUG |     Copied 998020170511003.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170511003.RWD
+2026-07-06 22:49:15,909 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170511003.RWD
+2026-07-06 22:49:21,668 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:21,668 | INFO |     ✓ TXT created: 998020170511003.txt
+2026-07-06 22:49:21,668 | INFO |   Processing: 998020170515007.RWD
+2026-07-06 22:49:21,669 | DEBUG |     Copied 998020170515007.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170515007.RWD
+2026-07-06 22:49:21,669 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170515007.RWD
+2026-07-06 22:49:27,389 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:27,390 | INFO |     ✓ TXT created: 998020170515007.txt
+2026-07-06 22:49:27,390 | INFO |   Processing: 998020170509001.RWD
+2026-07-06 22:49:27,390 | DEBUG |     Copied 998020170509001.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170509001.RWD
+2026-07-06 22:49:27,390 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170509001.RWD
+2026-07-06 22:49:33,102 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:33,103 | INFO |     ✓ TXT created: 998020170509001.txt
+2026-07-06 22:49:33,103 | INFO |   Processing: 998020170510002.RWD
+2026-07-06 22:49:33,103 | DEBUG |     Copied 998020170510002.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170510002.RWD
+2026-07-06 22:49:33,103 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170510002.RWD
+2026-07-06 22:49:38,814 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:38,815 | INFO |     ✓ TXT created: 998020170510002.txt
+2026-07-06 22:49:38,815 | INFO |   Processing: 998020170512004.RWD
+2026-07-06 22:49:38,816 | DEBUG |     Copied 998020170512004.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170512004.RWD
+2026-07-06 22:49:38,816 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170512004.RWD
+2026-07-06 22:49:44,595 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:44,596 | INFO |     ✓ TXT created: 998020170512004.txt
+2026-07-06 22:49:44,596 | INFO |   Processing: 998020170517009.RWD
+2026-07-06 22:49:44,597 | DEBUG |     Copied 998020170517009.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170517009.RWD
+2026-07-06 22:49:44,597 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170517009.RWD
+2026-07-06 22:49:50,312 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:50,313 | INFO |     ✓ TXT created: 998020170517009.txt
+2026-07-06 22:49:50,313 | INFO |   Processing: 998020170518010.RWD
+2026-07-06 22:49:50,314 | DEBUG |     Copied 998020170518010.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170518010.RWD
+2026-07-06 22:49:50,314 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170518010.RWD
+2026-07-06 22:49:56,049 | DEBUG |     SDR exit code: 0
+2026-07-06 22:49:56,050 | INFO |     ✓ TXT created: 998020170518010.txt
+2026-07-06 22:49:56,050 | INFO |   Processing: 998020170514006.RWD
+2026-07-06 22:49:56,050 | DEBUG |     Copied 998020170514006.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/998020170514006.RWD
+2026-07-06 22:49:56,050 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\998020170514006.RWD
+2026-07-06 22:50:01,754 | DEBUG |     SDR exit code: 0
+2026-07-06 22:50:01,755 | INFO |     ✓ TXT created: 998020170514006.txt
+2026-07-06 22:50:01,755 | INFO | RWD to TXT conversion complete. 10 file(s) produced.
+2026-07-06 22:50:01,755 | INFO | Converting 10 TXT file(s) to Excel ...
+2026-07-06 22:50:01,852 | INFO |   Excel created: 998020170509001.xlsx
+2026-07-06 22:50:02,783 | INFO |   Visualizations generated for 998020170509001
+2026-07-06 22:50:03,148 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170509001/998020170509001_report.pdf
+2026-07-06 22:50:03,148 | INFO |   Reports generated for 998020170509001
+2026-07-06 22:50:03,148 | INFO |   Moved 998020170509001.RWD to processed folder
+2026-07-06 22:50:03,187 | INFO |   Excel created: 998020170510002.xlsx
+2026-07-06 22:50:03,927 | INFO |   Visualizations generated for 998020170510002
+2026-07-06 22:50:04,283 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170510002/998020170510002_report.pdf
+2026-07-06 22:50:04,283 | INFO |   Reports generated for 998020170510002
+2026-07-06 22:50:04,283 | INFO |   Moved 998020170510002.RWD to processed folder
+2026-07-06 22:50:04,323 | INFO |   Excel created: 998020170511003.xlsx
+2026-07-06 22:50:05,110 | INFO |   Visualizations generated for 998020170511003
+2026-07-06 22:50:05,482 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170511003/998020170511003_report.pdf
+2026-07-06 22:50:05,482 | INFO |   Reports generated for 998020170511003
+2026-07-06 22:50:05,483 | INFO |   Moved 998020170511003.RWD to processed folder
+2026-07-06 22:50:05,521 | INFO |   Excel created: 998020170512004.xlsx
+2026-07-06 22:50:06,263 | INFO |   Visualizations generated for 998020170512004
+2026-07-06 22:50:06,615 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170512004/998020170512004_report.pdf
+2026-07-06 22:50:06,615 | INFO |   Reports generated for 998020170512004
+2026-07-06 22:50:06,615 | INFO |   Moved 998020170512004.RWD to processed folder
+2026-07-06 22:50:06,655 | INFO |   Excel created: 998020170513005.xlsx
+2026-07-06 22:50:07,401 | INFO |   Visualizations generated for 998020170513005
+2026-07-06 22:50:07,763 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170513005/998020170513005_report.pdf
+2026-07-06 22:50:07,763 | INFO |   Reports generated for 998020170513005
+2026-07-06 22:50:07,763 | INFO |   Moved 998020170513005.RWD to processed folder
+2026-07-06 22:50:07,801 | INFO |   Excel created: 998020170514006.xlsx
+2026-07-06 22:50:08,598 | INFO |   Visualizations generated for 998020170514006
+2026-07-06 22:50:08,952 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170514006/998020170514006_report.pdf
+2026-07-06 22:50:08,952 | INFO |   Reports generated for 998020170514006
+2026-07-06 22:50:08,952 | INFO |   Moved 998020170514006.RWD to processed folder
+2026-07-06 22:50:08,992 | INFO |   Excel created: 998020170515007.xlsx
+2026-07-06 22:50:09,752 | INFO |   Visualizations generated for 998020170515007
+2026-07-06 22:50:10,112 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170515007/998020170515007_report.pdf
+2026-07-06 22:50:10,112 | INFO |   Reports generated for 998020170515007
+2026-07-06 22:50:10,112 | INFO |   Moved 998020170515007.RWD to processed folder
+2026-07-06 22:50:10,153 | INFO |   Excel created: 998020170516008.xlsx
+2026-07-06 22:50:10,900 | INFO |   Visualizations generated for 998020170516008
+2026-07-06 22:50:11,252 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170516008/998020170516008_report.pdf
+2026-07-06 22:50:11,252 | INFO |   Reports generated for 998020170516008
+2026-07-06 22:50:11,252 | INFO |   Moved 998020170516008.RWD to processed folder
+2026-07-06 22:50:11,290 | INFO |   Excel created: 998020170517009.xlsx
+2026-07-06 22:50:12,077 | INFO |   Visualizations generated for 998020170517009
+2026-07-06 22:50:12,440 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170517009/998020170517009_report.pdf
+2026-07-06 22:50:12,440 | INFO |   Reports generated for 998020170517009
+2026-07-06 22:50:12,440 | INFO |   Moved 998020170517009.RWD to processed folder
+2026-07-06 22:50:12,478 | INFO |   Excel created: 998020170518010.xlsx
+2026-07-06 22:50:13,227 | INFO |   Visualizations generated for 998020170518010
+2026-07-06 22:50:13,570 | INFO | Generated PDF report: /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/reports/998020170518010/998020170518010_report.pdf
+2026-07-06 22:50:13,570 | INFO |   Reports generated for 998020170518010
+2026-07-06 22:50:13,570 | INFO |   Moved 998020170518010.RWD to processed folder
+2026-07-06 22:50:13,570 | INFO | ------------------------------------------
+2026-07-06 22:50:13,570 | INFO | Excel files created : 10
+2026-07-06 22:50:13,571 | INFO | Output folder       : /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/outputs
+2026-07-06 22:50:13,571 | INFO | Log saved to        : /Users/neilnickson/Documents/NIWE Parsers/RWD_Automation/logs/conversion_20260706_224902.log
+2026-07-06 22:50:13,571 | INFO | Done.

@@ -1,0 +1,70 @@
+============================================================
+DATA QUALITY REPORT
+============================================================
+
+Dataset            : ID150020_20211117_122757.log_20211117_122803
+
+Rows               : 48
+Columns            : 52
+
+Missing Values     : 53
+Total Cells        : 2496
+Data Availability  : 97.88%
+
+Duplicate Timestamps : 0
+
+────────────────────────────────────────
+Missing Values By Column
+────────────────────────────────────────
+    DateTime                                                 0  (  0.0%)
+    Battery                                                  0  (  0.0%)
+    F1_WS_100_0_A100L2/LK                                    0  (  0.0%)
+    F1_WS_100_0_A100L2/LK-STDev                              0  (  0.0%)
+    F1_WS_100_0_A100L2/LK-Min                                0  (  0.0%)
+    F1_WS_100_0_A100L2/LK-Max                                0  (  0.0%)
+    F1_WS_100_0_A100L2/LK-TI30                               0  (  0.0%)
+    F2_WS_100_180_A100L2/LK                                  0  (  0.0%)
+    F2_WS_100_180_A100L2/LK-STDev                            0  (  0.0%)
+    F2_WS_100_180_A100L2/LK-Min                              0  (  0.0%)
+    F2_WS_100_180_A100L2/LK-Max                              0  (  0.0%)
+    F2_WS_100_180_A100L2/LK-TI30                             0  (  0.0%)
+    F3_WS_80_180_A100L2/LK                                   0  (  0.0%)
+    F3_WS_80_180_A100L2/LK-STDev                             0  (  0.0%)
+    F3_WS_80_180_A100L2/LK-Min                               0  (  0.0%)
+    F3_WS_80_180_A100L2/LK-Max                               0  (  0.0%)
+    F4_WS_50_180_A100L2/LK                                   0  (  0.0%)
+    F4_WS_50_180_A100L2/LK-STDev                             0  (  0.0%)
+    F4_WS_50_180_A100L2/LK-Min                               0  (  0.0%)
+    F4_WS_50_180_A100L2/LK-Max                               0  (  0.0%)
+    F5_WS_10_180_A100L2/LK                                   0  (  0.0%)
+    F5_WS_10_180_A100L2/LK-STDev                             0  (  0.0%)
+    F5_WS_10_180_A100L2/LK-Min                               0  (  0.0%)
+    F5_WS_10_180_A100L2/LK-Max                               0  (  0.0%)
+    A1_WD_98_0_200M                                          0  (  0.0%)
+    A1_WD_98_0_200M-STDev                                    0  (  0.0%)
+    A1_WD_98_0_200M-Min                                      0  (  0.0%)
+    A1_WD_98_0_200M-Max                                      0  (  0.0%)
+    A2_WD_78_0_200M                                          0  (  0.0%)
+    A2_WD_78_0_200M-STDev                                    0  (  0.0%)
+    A2_WD_78_0_200M-Min                                      0  (  0.0%)
+    A2_WD_78_0_200M-Max                                      0  (  0.0%)
+    A3_WD_48_0_200M                                          0  (  0.0%)
+    A3_WD_48_0_200M-STDev                                    0  (  0.0%)
+    A3_WD_48_0_200M-Min                                      0  (  0.0%)
+    A3_WD_48_0_200M-Max                                      0  (  0.0%)
+    A4_V_10_0_VOLTS                                          0  (  0.0%)
+    A4_V_10_0_VOLTS-STDev                                    0  (  0.0%)
+    A4_V_10_0_VOLTS-Min                                      0  (  0.0%)
+    A4_V_10_0_VOLTS-Max                                      0  (  0.0%)
+    A5_PR_10_0_Setra276_600-1100_12V                        16  ( 33.3%)
+    A5_PR_10_0_Setra276_600-1100_12V-STDev                   0  (  0.0%)
+    A5_PR_10_0_Setra276_600-1100_12V-Min                    16  ( 33.3%)
+    A5_PR_10_0_Setra276_600-1100_12V-Max                    20  ( 41.7%)
+    A6_RAD_12_0_THERMOPILE                                   0  (  0.0%)
+    A6_RAD_12_0_THERMOPILE-STDev                             0  (  0.0%)
+    A6_RAD_12_0_THERMOPILE-Min                               0  (  0.0%)
+    A6_RAD_12_0_THERMOPILE-Max                               1  (  2.1%)
+    A7_V_10_0_VOLTS                                          0  (  0.0%)
+    A7_V_10_0_VOLTS-STDev                                    0  (  0.0%)
+    A7_V_10_0_VOLTS-Min                                      0  (  0.0%)
+    A7_V_10_0_VOLTS-Max                                      0  (  0.0%)

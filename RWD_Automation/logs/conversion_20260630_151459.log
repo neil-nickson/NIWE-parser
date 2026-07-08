@@ -1,0 +1,37 @@
+2026-06-30 15:14:59,044 | INFO | Found 2 RWD file(s) in /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/input
+2026-06-30 15:14:59,044 | INFO | Starting RWD to TXT conversion via SDR ...
+2026-06-30 15:14:59,044 | DEBUG |   Platform       : Darwin
+2026-06-30 15:14:59,044 | DEBUG |   SDR path       : /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe
+2026-06-30 15:14:59,044 | DEBUG |   Input folder   : /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/input
+2026-06-30 15:14:59,044 | DEBUG |   TXT output     : /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/outputs/txt
+2026-06-30 15:14:59,044 | DEBUG |   Use site file  : False
+2026-06-30 15:14:59,044 | INFO | Detected macOS — using Wine to run SDR.exe
+2026-06-30 15:14:59,064 | DEBUG |   Wine version: wine-11.0
+2026-06-30 15:14:59,064 | INFO | No .NSF site file configured. Continuing without a site file.
+2026-06-30 15:14:59,064 | INFO |   Processing: 8616_20140406_003.RWD
+2026-06-30 15:14:59,065 | DEBUG |     Copied 8616_20140406_003.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/8616_20140406_003.RWD
+2026-06-30 15:14:59,065 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\8616_20140406_003.RWD
+2026-06-30 15:14:59,919 | DEBUG |     SDR exit code: 0
+2026-06-30 15:14:59,920 | INFO |     ✓ TXT created: 8616_20140406_003.txt
+2026-06-30 15:14:59,920 | INFO |   Processing: 8616_20140405_002.RWD
+2026-06-30 15:14:59,920 | DEBUG |     Copied 8616_20140405_002.RWD → /Users/neilnickson/.wine/drive_c/NRG/RawData/8616_20140405_002.RWD
+2026-06-30 15:14:59,920 | DEBUG |     Wine command: wine /Users/neilnickson/.wine/drive_c/NRG/SymDR/SDR.exe /q C:\NRG\RawData\8616_20140405_002.RWD
+2026-06-30 15:15:00,609 | DEBUG |     SDR exit code: 0
+2026-06-30 15:15:00,609 | INFO |     ✓ TXT created: 8616_20140405_002.txt
+2026-06-30 15:15:00,609 | INFO | RWD to TXT conversion complete. 2 file(s) produced.
+2026-06-30 15:15:00,609 | INFO | Converting 2 TXT file(s) to Excel ...
+2026-06-30 15:15:00,692 | INFO |   Excel created: 8616_20140405_002.xlsx
+2026-06-30 15:15:01,528 | INFO |   Visualizations generated for 8616_20140405_002
+2026-06-30 15:15:01,876 | INFO | Generated PDF report: /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/reports/8616_20140405_002/8616_20140405_002_report.pdf
+2026-06-30 15:15:01,876 | INFO |   Reports generated for 8616_20140405_002
+2026-06-30 15:15:01,876 | INFO |   Moved 8616_20140405_002.RWD to processed folder
+2026-06-30 15:15:01,908 | INFO |   Excel created: 8616_20140406_003.xlsx
+2026-06-30 15:15:02,582 | INFO |   Visualizations generated for 8616_20140406_003
+2026-06-30 15:15:02,916 | INFO | Generated PDF report: /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/reports/8616_20140406_003/8616_20140406_003_report.pdf
+2026-06-30 15:15:02,916 | INFO |   Reports generated for 8616_20140406_003
+2026-06-30 15:15:02,916 | INFO |   Moved 8616_20140406_003.RWD to processed folder
+2026-06-30 15:15:02,916 | INFO | ------------------------------------------
+2026-06-30 15:15:02,916 | INFO | Excel files created : 2
+2026-06-30 15:15:02,916 | INFO | Output folder       : /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/outputs
+2026-06-30 15:15:02,916 | INFO | Log saved to        : /Users/neilnickson/Downloads/NIWE Parsers/RWD_Automation/logs/conversion_20260630_151459.log
+2026-06-30 15:15:02,916 | INFO | Done.
