@@ -31,7 +31,7 @@ Whether you are dealing with proprietary binary logger formats (`.NDF`, `.WND`, 
 
 * **Binary Reverse-Engineering:** Includes dedicated decoders for Second Wind Nomad (`.NDF`) and Kintech Atlas (`.WND`) binary files, developed as native standalone parsers through reverse engineering of the binary file formats.
 * **Engineering-Compatible Resampling:** Implements standardized timestamp alignment, interval handling, and engineering-compatible resampling to produce engineering-ready outputs conforming to industry conventions.
-* **Meteorological Computations:** Automatically computes Ideal Gas Air Density ($\\rho$), Wind Power Density (WPD), Turbulence Intensity (TI30), and Wind Shear ($\\alpha$).
+* **Meteorological Computations:** Automatically computes Ideal Gas Air Density (ρ), Wind Power Density (WPD), Turbulence Intensity (TI30), and Wind Shear (α).
 * **Automated Visualization:** Generates Wind Roses, vertical Wind Shear profiles, and Pearson correlation matrices to detect iced or failing anemometers.
 
 ---
@@ -43,7 +43,7 @@ The system is decoupled into four specialized hardware parsers. Below is an over
 ### Ammonit (`ammonit/`)
 Designed for **Ammonit** meteorological masts, focusing on extracting heavily nested CSV/TXT files.
 * **Intelligent Sniffing:** Automatically identifies channels by scanning for regex patterns (e.g., matching `Speed` + `m/s` or `Direction` + `deg`).
-* **Vertical Shear Extraction:** It parses sensor heights directly from the column headers (e.g., `WindSpeed_100m`) and dynamically aggregates the mean wind speeds to calculate the Wind Shear Exponent ($\\alpha$) using the highest available sensors.
+* **Vertical Shear Extraction:** It parses sensor heights directly from the column headers (e.g., `WindSpeed_100m`) and dynamically aggregates the mean wind speeds to calculate the Wind Shear Exponent (α) using the highest available sensors.
 * **Automated QA:** Outputs raw text-based statistical quality summaries before rendering the final visual PDF.
 
 ### Kintech (`kintech/`)
@@ -83,15 +83,19 @@ Automates the complete decoding workflow for **NRG Systems** Symphonie loggers (
 
 Once data is extracted and normalized by the parsers, it enters `visualize_outputs.py`. The following meteorological computations are applied:
 
-### Wind Shear ($\\alpha$) and Power Law
-The engine extracts height metadata and computes the **Wind Shear Exponent ($\\alpha$)** using the Power Law profile. It utilizes the highest ($H_2$) and lowest ($H_1$) anemometers ($V_2, V_1$):
-$$ \\alpha = \\frac{\\ln(V_2 / V_1)}{\\ln(H_2 / H_1)} $$
+### Wind Shear (α) and Power Law
+The engine extracts height metadata and computes the **Wind Shear Exponent (α)** using the Power Law profile. It utilizes the highest (H₂) and lowest (H₁) anemometers (V₂, V₁):
+
+α = ln(V₂ / V₁) / ln(H₂ / H₁)
+
 *Plotted as a vertical gradient profile to visualize boundary layer shear.*
 
 ### Air Density and Wind Power Density (WPD)
-If a barometric pressure channel is available, the implementation computes Air Density ($\\rho$) using a simplified form of the Ideal Gas Law under the assumption of a fixed standard temperature ($T \\approx 288.15 \\text{ K}$) and dry-air gas constant ($R_{spec} \\approx 287.05 \\text{ J}/(\\text{kg}\\cdot\\text{K})$). The combined constant $R_{spec} \\times T \\approx 82791$:
-$$ \\rho = \\frac{P_{Pa}}{82791.0} $$
-This $\\rho$ is then used to compute the **Wind Power Density** ($0.5 \\cdot \\rho \\cdot V^3$). Note: this approximation assumes a standard atmosphere temperature; for site-specific accuracy, measured temperature data should be incorporated.
+If a barometric pressure channel is available, the implementation computes Air Density (ρ) using a simplified form of the Ideal Gas Law under the assumption of a fixed standard temperature (T ≈ 288.15 K) and dry-air gas constant (R_spec ≈ 287.05 J/(kg×K)). The combined constant R_spec × T ≈ 82791:
+
+ρ = P(Pa) / 82791.0
+
+This ρ is then used to compute the **Wind Power Density** (0.5 × ρ × V³). Note: this approximation assumes a standard atmosphere temperature; for site-specific accuracy, measured temperature data should be incorporated.
 
 ### Wind Rose Generation
 By coupling Wind Speed and Wind Direction channels, the engine maps valid intersections onto a polar coordinate system using `WindroseAxes`. This generates a directional frequency distribution, critical for micro-siting wind turbines.
@@ -300,7 +304,7 @@ NIWE-Parsers/
 
 ## License
 
-This project is currently unlicensed. A license will be added before public release.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
